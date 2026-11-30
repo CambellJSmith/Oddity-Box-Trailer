@@ -1,6 +1,6 @@
 #!/bin/bash
 # Render the NEON trailer: Godot movie writer (GPU, invisible headless Weston),
-# then mux with the music into an H.264 MP4 next to this folder.
+# then encode with the music straight to a 10 MB 480p MP4 next to this folder.
 set -eu
 HERE="$(cd "$(dirname "$0")" && pwd)"
 OUT="$HERE/out"; mkdir -p "$OUT"
@@ -16,7 +16,5 @@ rm -f "$OUT/trailer.avi"
 godot --path "$HERE" --display-driver wayland --resolution 1920x1080 --audio-driver Dummy \
   --write-movie "$OUT/trailer.avi" --fixed-fps 30 > "$OUT/render.log" 2>&1
 grep -E "SCRIPT ERROR" -A2 "$OUT/render.log" | head -20 || true
-FINAL="$HERE/../Oddity_Box_Trailer_Neon.mp4"
-ffmpeg -loglevel error -y -i "$OUT/trailer.avi" -i "$HERE/audio/beat.wav" -map 0:v -map 1:a \
-  -c:v libx264 -preset slow -crf 21 -tune grain -pix_fmt yuv420p -c:a aac -b:a 256k -shortest -movflags +faststart "$FINAL"
-echo "wrote $FINAL ($(du -h "$FINAL" | cut -f1))"
+# Straight to the 10 MB share version (no full-size master).
+"$HERE/../encode_10mb.sh" "$OUT/trailer.avi" "$HERE/audio/beat.wav" "$HERE/../Oddity_Box_Trailer_Neon_10mb.mp4"

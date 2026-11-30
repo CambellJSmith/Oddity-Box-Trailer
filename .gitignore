@@ -19,3 +19,4 @@ edit/import.log
 # Godot editor cache
 .godot/
 capture/probe/*/log.txt
+edit_comic/out/

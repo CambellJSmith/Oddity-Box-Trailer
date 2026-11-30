@@ -11,9 +11,12 @@ There are two cuts with the same games, clips and taglines in different styles:
 - **Neon**: 80s arcade / VHS synthwave, with chrome and neon type, a sunset grid, slanted panels,
   split-screen mosaics and a fast-forward montage, over a synthwave score (`edit_neon/`).
   Small 480p copy: `Oddity_Box_Trailer_Neon_10mb.mp4`.
+- **Comic**: a Saturday-morning comic book. Each genre is a page whose panels come alive one by one,
+  with caption boxes, SFX bursts and speech bubbles, over a funky breakbeat score (`edit_comic/`).
+  `Oddity_Box_Trailer_Comic_10mb.mp4`.
 
-The full 1080p masters are over GitHub's 100 MB file limit, so they aren't in the repo.
-Each cut's `render.sh` rebuilds its master.
+Each cut's `render.sh` renders the trailer and encodes it straight to the 10 MB 480p file next to
+this README, using `encode_10mb.sh`, which sizes the bitrate to the trailer's length.
 
 ## How it's made
 
@@ -36,7 +39,7 @@ Everything is code: gameplay is captured by scripted bots, and the edit, graphic
 - `bg.gdshader` draws the backgrounds (starburst, halftone, stripes, checker); `crt.gdshader` adds the CRT finish.
 - `make_music.py` synthesizes the chiptune soundtrack (`audio/beat.wav`) from the same edit,
   so the music and the cuts share one beat grid.
-- `render.sh` renders the full trailer (about 25 minutes) to `../Oddity_Box_Trailer.mp4`.
+- `render.sh` renders the full trailer (about 25 minutes) and encodes it to `../Oddity_Box_Trailer_10mb.mp4`.
   `preview.sh <from_frame> <frames>` renders a section; start it at an event's first frame.
 
 The committed `edit/clips/` segments are enough to re-render without the raw captures.
@@ -48,8 +51,17 @@ To change in-points or add games, clone the `Oddity-*` repos into `repos/`, reca
 - `trailer.gd` builds the neon timeline. `synth.gdshader` draws the sunset grid, warp and panel
   backgrounds; `chrome.gdshader` does the chrome lettering; `mask.gdshader` cuts video into slanted
   panels; `vhs.gdshader` is the tape finish (tracking, glitches, CRT power-on).
-- `make_music.py` synthesizes the synthwave track (needs scipy). `render.sh` writes `../Oddity_Box_Trailer_Neon.mp4`.
+- `make_music.py` synthesizes the synthwave track (needs scipy). `render.sh` writes `../Oddity_Box_Trailer_Neon_10mb.mp4`.
 - `assets` is a link to `edit/assets`; the neon fonts are in `edit_neon/fonts`.
 
+### `edit_comic/`: the comic cut (a third Godot 4 project)
+- `build_edl.py` reads the shared content from `edit/build_edl.py` and lays it out at 90 BPM
+  (20 frames per beat), one `page` event per chapter plus an SFX word for every game.
+- `trailer.gd` builds the pages, the panel-to-panel camera, captions, bursts and bubbles.
+  `comic.gdshader` draws paper, action lines, Ben-Day dots and stripes; `quad.gdshader` clips video
+  and cover art to slanted panels; `print.gdshader` is the printed-comic finish.
+- `make_music.py` synthesizes the funky breakbeat (needs scipy).
+- The lettering font is Fredoka (SIL Open Font License, `edit_comic/fonts/Fredoka-OFL.txt`).
+
 ## Requirements
-Godot 4.x, Python 3 with numpy (and scipy for the neon cut), ffmpeg (with libx264 and libtheora), Weston, and qrencode.
+Godot 4.x, Python 3 with numpy (and scipy for the neon and comic cuts), ffmpeg (with libx264 and libtheora), Weston, and qrencode.
