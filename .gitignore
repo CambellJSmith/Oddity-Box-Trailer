@@ -1,0 +1,18 @@
+# Clones of the private Oddity-* game repos (capture/record.sh reads them from here)
+repos/
+
+# Over GitHub's 100 MB limit: raw 1080p captures, renders and full-size masters
+*.avi
+Oddity_Box_Trailer.mp4
+Oddity_Box_Trailer_share.mp4
+edit/out/
+
+# Per-game sandbox HOMEs, settings backups and run logs from capturing
+capture/sandbox_home/
+capture/backup/
+capture/logs/
+edit/import.log
+
+# Godot editor cache
+.godot/
+capture/probe/*/log.txt
