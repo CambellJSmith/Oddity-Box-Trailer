@@ -1,0 +1,441 @@
+{
+ "bpm": 81.81818181818181,
+ "fps": 30,
+ "beat_frames": 22,
+ "total_beats": 242,
+ "events": [
+  {
+   "kind": "open",
+   "start": 0,
+   "beats": 8,
+   "text": "WHAT'S IN THE BOX?",
+   "flash": {
+    "logos": [
+     "Oddity Box Logo 106",
+     "Oddity Box Logo 131",
+     "Oddity Box Logo 002",
+     "Oddity Box Logo 084",
+     "Oddity Box Logo 123",
+     "Oddity Box Logo 143",
+     "Oddity Box Logo 099",
+     "Oddity Box Logo 007",
+     "Oddity Box Logo 116",
+     "Oddity Box Logo 030",
+     "Oddity Box Logo 129",
+     "Oddity Box Logo 038",
+     "Oddity Box Logo Final"
+    ],
+    "each_s": 0.06666666666666667
+   }
+  },
+  {
+   "kind": "logo",
+   "start": 8,
+   "beats": 4
+  },
+  {
+   "kind": "slam",
+   "start": 12,
+   "beats": 2,
+   "words": [
+    "ONE",
+    "BOX."
+   ],
+   "color": "cyan"
+  },
+  {
+   "kind": "slam",
+   "start": 14,
+   "beats": 2,
+   "words": [
+    "ENDLESS",
+    "ODDITIES!"
+   ],
+   "color": "pink"
+  },
+  {
+   "kind": "card",
+   "start": 16,
+   "beats": 4,
+   "text": "SHOOT IT!",
+   "color": "pink",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 20,
+   "beats": 8,
+   "clip": "game01_0010_8b",
+   "game": "game01",
+   "title": "Lorem Blaster",
+   "tagline": "PLACEHOLDER POWER",
+   "color": "pink",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 28,
+   "beats": 8,
+   "clip": "game02_0020_8b",
+   "game": "game02",
+   "title": "Ipsum Brawl",
+   "tagline": "TEXT GOES HERE",
+   "color": "pink",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 36,
+   "beats": 9,
+   "clip": "game03_0030_9b",
+   "game": "game03",
+   "title": "Dolor Dash",
+   "tagline": "FAKE IT TILL YOU MAKE IT",
+   "color": "pink",
+   "new": false
+  },
+  {
+   "kind": "card",
+   "start": 45,
+   "beats": 4,
+   "text": "RACE IT!",
+   "color": "cyan",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 49,
+   "beats": 8,
+   "clip": "game04_0040_8b",
+   "game": "game04",
+   "title": "Sit Amet Smash",
+   "tagline": "SAMPLE ACTION, REAL FUN",
+   "color": "cyan",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 57,
+   "beats": 8,
+   "clip": "game05_0050_8b",
+   "game": "game05",
+   "title": "Consectetur Cart",
+   "tagline": "YOUR TAGLINE HERE",
+   "color": "cyan",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 65,
+   "beats": 9,
+   "clip": "game06_0010_9b",
+   "game": "game06",
+   "title": "Elit Escape",
+   "tagline": "LOREM IPSUM LEVELS",
+   "color": "cyan",
+   "new": false
+  },
+  {
+   "kind": "card",
+   "start": 74,
+   "beats": 4,
+   "text": "BUILD IT!",
+   "color": "lime",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 78,
+   "beats": 8,
+   "clip": "game07_0020_8b",
+   "game": "game07",
+   "title": "Sed Do Slide",
+   "tagline": "NOT A REAL GAME",
+   "color": "lime",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 86,
+   "beats": 8,
+   "clip": "game08_0030_8b",
+   "game": "game08",
+   "title": "Eiusmod Echo",
+   "tagline": "DUMMY DRAMA",
+   "color": "lime",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 94,
+   "beats": 9,
+   "clip": "game09_0040_9b",
+   "game": "game09",
+   "title": "Tempor Tumble",
+   "tagline": "TEST PATTERN TERROR",
+   "color": "lime",
+   "new": false
+  },
+  {
+   "kind": "card",
+   "start": 103,
+   "beats": 4,
+   "text": "SOLVE IT!",
+   "color": "purple",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 107,
+   "beats": 8,
+   "clip": "game10_0050_8b",
+   "game": "game10",
+   "title": "Labore Lasers",
+   "tagline": "PIXELS PENDING",
+   "color": "purple",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 115,
+   "beats": 8,
+   "clip": "game11_0010_8b",
+   "game": "game11",
+   "title": "Magna Match",
+   "tagline": "STAND-IN SPECTACLE",
+   "color": "purple",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 123,
+   "beats": 9,
+   "clip": "game12_0020_9b",
+   "game": "game12",
+   "title": "Aliqua Arena",
+   "tagline": "BETA BEYOND BELIEF",
+   "color": "purple",
+   "new": false
+  },
+  {
+   "kind": "card",
+   "start": 132,
+   "beats": 4,
+   "text": "PARTY IT!",
+   "color": "orange",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 136,
+   "beats": 8,
+   "clip": "game13_0030_8b",
+   "game": "game13",
+   "title": "Ut Enim Orbit",
+   "tagline": "MOCK-UP MAYHEM",
+   "color": "orange",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 144,
+   "beats": 8,
+   "clip": "game14_0040_8b",
+   "game": "game14",
+   "title": "Minim Maze",
+   "tagline": "DRAFT DESTRUCTION",
+   "color": "orange",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 152,
+   "beats": 9,
+   "clip": "game15_0050_9b",
+   "game": "game15",
+   "title": "Veniam Vault",
+   "tagline": "SKETCHY SPEEDRUN",
+   "color": "orange",
+   "new": false
+  },
+  {
+   "kind": "card",
+   "start": 161,
+   "beats": 4,
+   "text": "FRESH IN THE BOX!",
+   "color": "yellow",
+   "new": true
+  },
+  {
+   "kind": "game",
+   "start": 165,
+   "beats": 8,
+   "clip": "game16_0010_8b",
+   "game": "game16",
+   "title": "Quis Quest",
+   "tagline": "TEMPLATE THRILLS",
+   "color": "yellow",
+   "new": true
+  },
+  {
+   "kind": "game",
+   "start": 173,
+   "beats": 8,
+   "clip": "game17_0020_8b",
+   "game": "game17",
+   "title": "Nostrud Nova",
+   "tagline": "ALL THE WORDS, NONE REAL",
+   "color": "yellow",
+   "new": true
+  },
+  {
+   "kind": "game",
+   "start": 181,
+   "beats": 9,
+   "clip": "game18_0030_9b",
+   "game": "game18",
+   "title": "Exercitation Express",
+   "tagline": "COMING SOON-ISH",
+   "color": "yellow",
+   "new": true
+  },
+  {
+   "kind": "slam",
+   "start": 190,
+   "beats": 2,
+   "words": [
+    "MORE",
+    "ON THE WAY!"
+   ],
+   "color": "yellow"
+  },
+  {
+   "kind": "rapid",
+   "start": 192,
+   "beats": 2,
+   "clip": "game01_0020_2b",
+   "game": "game01",
+   "title": "Lorem Blaster",
+   "index": 0
+  },
+  {
+   "kind": "rapid",
+   "start": 194,
+   "beats": 2,
+   "clip": "game06_0030_2b",
+   "game": "game06",
+   "title": "Elit Escape",
+   "index": 1
+  },
+  {
+   "kind": "rapid",
+   "start": 196,
+   "beats": 2,
+   "clip": "game11_0040_2b",
+   "game": "game11",
+   "title": "Magna Match",
+   "index": 2
+  },
+  {
+   "kind": "rapid",
+   "start": 198,
+   "beats": 2,
+   "clip": "game16_0050_2b",
+   "game": "game16",
+   "title": "Quis Quest",
+   "index": 3
+  },
+  {
+   "kind": "rapid",
+   "start": 200,
+   "beats": 2,
+   "clip": "game03_0060_2b",
+   "game": "game03",
+   "title": "Dolor Dash",
+   "index": 4
+  },
+  {
+   "kind": "rapid",
+   "start": 202,
+   "beats": 2,
+   "clip": "game08_0070_2b",
+   "game": "game08",
+   "title": "Eiusmod Echo",
+   "index": 5
+  },
+  {
+   "kind": "rapid",
+   "start": 204,
+   "beats": 2,
+   "clip": "game13_0020_2b",
+   "game": "game13",
+   "title": "Ut Enim Orbit",
+   "index": 6
+  },
+  {
+   "kind": "rapid",
+   "start": 206,
+   "beats": 2,
+   "clip": "game18_0030_2b",
+   "game": "game18",
+   "title": "Exercitation Express",
+   "index": 7
+  },
+  {
+   "kind": "rapid",
+   "start": 208,
+   "beats": 2,
+   "clip": "game05_0040_2b",
+   "game": "game05",
+   "title": "Consectetur Cart",
+   "index": 8
+  },
+  {
+   "kind": "rapid",
+   "start": 210,
+   "beats": 2,
+   "clip": "game10_0050_2b",
+   "game": "game10",
+   "title": "Labore Lasers",
+   "index": 9
+  },
+  {
+   "kind": "rapid",
+   "start": 212,
+   "beats": 2,
+   "clip": "game15_0060_2b",
+   "game": "game15",
+   "title": "Veniam Vault",
+   "index": 10
+  },
+  {
+   "kind": "rapid",
+   "start": 214,
+   "beats": 2,
+   "clip": "game02_0070_2b",
+   "game": "game02",
+   "title": "Ipsum Brawl",
+   "index": 11
+  },
+  {
+   "kind": "launcher",
+   "start": 216,
+   "beats": 8,
+   "clip": "launcher_carousel_x2_8b",
+   "text": "ONE BOX. ALL THE ODDITIES."
+  },
+  {
+   "kind": "grid",
+   "start": 224,
+   "beats": 8,
+   "text": "THE BOX KEEPS GROWING"
+  },
+  {
+   "kind": "end",
+   "start": 232,
+   "beats": 10,
+   "text": "ON STEAM",
+   "logo_qr_from_s": 0.5
+  }
+ ]
+}

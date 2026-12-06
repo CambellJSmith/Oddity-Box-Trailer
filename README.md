@@ -27,7 +27,11 @@ Each cut is delivered twice, from the same assets, style, taglines and song (rul
 | **Long** | 16:9, 1920x1080 | 2:30 to 3:00 | `Oddity_Box_Trailer_<Name>.mp4` |
 | **Short** | 9:16, 1080x1920, for Shorts/Reels/TikTok | 30 to 45 s | `Oddity_Box_Trailer_<Name>_Short.mp4` |
 
-The short keeps the cut's look and music but is re-cut for a phone. **The Cambell's Oddity Box logo and the
+The short is the **same trailer in a phone layout, not a new design**: a cut-down of the long version's own
+sequence, with its look, words, clips and song unchanged. Only the 9:16 layout, the length, the always-on
+logo + QR, and dropping events that don't suit a phone may differ. When the look of the long cut changes,
+change the short to match, and compare contact sheets of both before calling a cut done
+([`shared/formats.py`](shared/formats.py) has the full rule). **The Cambell's Oddity Box logo and the
 Steam QR code must be on screen on every frame of the short**, on the topmost layer above any finish
 shader, at a fixed spot clear of the platform UI, with the QR on a white plate big enough to scan. The long
 version always **opens** with a quick flash through many of the logo variants in `shared/assets/logos/`,
@@ -36,6 +40,17 @@ least 4 seconds of the official logo and the QR code together, plus whatever oth
 (none of it required). A new
 cut isn't done until both versions exist and `check_formats.py` passes; `build_edl.py` also refuses a
 long edit outside 150-180 s.
+
+### Sample cut and the vertical short
+`cuts/sample/` is a full example with **fake** content (placeholder games, taglines, covers and test-pattern
+"gameplay"; `shared/sample/`), built to show both versions end to end:
+`python3 shared/sample/make_sample.py && python3 shared/sample/make_cut.py`, then `cuts/sample/render.sh`
+(long) and `cuts/sample/short.sh` (vertical short).
+
+The short is made by the shared engine in `shared/short/`: `build_short.py` makes `short_edl.json`, its
+clips and a soundtrack spliced from the cut's own song; `short.gd` draws it at 1080x1920 with the logo and
+QR on an always-on HUD layer; `render_short.sh` renders and encodes it. To give another cut its short, run
+`shared/short/render_short.sh <cut> <Name>`.
 
 ## Layout
 

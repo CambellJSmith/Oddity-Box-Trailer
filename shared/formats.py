@@ -8,6 +8,26 @@ style, ideas, taglines and song (a cover of the Oddity Box theme):
   SHORT  the vertical short    9:16  1080x1920   30-45 s    renders/Oddity_Box_Trailer_<Name>_Short.mp4
          (YouTube Shorts / Reels / TikTok)
 
+ONE DESIGN, TWO LAYOUTS. The short is the long cut re-laid-out for a phone, not
+a new design. Anyone watching both must see the same trailer. So the short:
+  - is a cut-down of the long cut's own sequence: the same kinds of event, in the
+    same order, opening and ending the same way, just with fewer of them;
+  - uses the long cut's visual language unchanged: its palette, fonts, type
+    treatment, backgrounds, finish, and the way it presents a clip;
+  - takes every word, colour, clip choice and piece of art from the long cut's
+    edit data (edl.json and the shared content), never re-written or re-chosen
+    for the short;
+  - plays the long cut's own song.
+The ONLY allowed differences:
+  1. the 9:16 layout (and the platform safe zones it has to respect);
+  2. length: fewer events, so it runs 30-45 s;
+  3. the always-on HUD: official logo and QR on every frame (below);
+  4. events that don't suit a phone may be dropped.
+Anything else that differs is a bug. When the long cut's look changes, change the
+short the same way; when a cut gets its own look, its short gets it too.
+shared/check_formats.py checks the sequence and the words; the look is on you,
+so ALWAYS compare a contact sheet of both before calling a cut done.
+
 The LONG version's shape:
 
   OPENING  starts with a quick flash through many different versions of the
@@ -20,6 +40,12 @@ The LONG version's shape:
            official logo AND the Steam QR code are on screen together, plus whatever
            other good stuff suits the cut (the store line, a tagline, "more on the
            way", ...: none of it is required). Nothing covers the logo or QR in that time.
+
+THE LOGO IS ALWAYS DRAWN BARE. Every logo file in shared/assets/logos/ is a true
+cut-out with a transparent background, and it must be drawn directly onto the
+picture: never on a plate, panel, box, tint or blur, and never with a visible
+rectangle around it (no semi-transparent "backing" to help it read; the artwork
+carries its own edge). This applies to every use: flash, hero, end card, HUD.
 
 The SHORT must show the "Cambell's Oddity Box" logo AND the Steam QR code on
 screen on EVERY frame, from the first to the last (no fades-in, no cover-ups

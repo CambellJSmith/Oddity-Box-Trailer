@@ -21,3 +21,6 @@ cuts/retro/import.log
 .godot/
 __pycache__/
 music/songs/
+
+# Temporary 1080x1920 override written while a short renders
+cuts/*/override.cfg

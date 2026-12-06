@@ -1,0 +1,202 @@
+{
+ "bpm": 81.81818181818181,
+ "fps": 30,
+ "beat_frames": 22,
+ "total_beats": 56,
+ "width": 1080,
+ "height": 1920,
+ "hud_always_on": true,
+ "events": [
+  {
+   "kind": "open",
+   "start": 0,
+   "beats": 8,
+   "text": "WHAT'S IN THE BOX?",
+   "flash": {
+    "logos": [
+     "Oddity Box Logo 106",
+     "Oddity Box Logo 131",
+     "Oddity Box Logo 002",
+     "Oddity Box Logo 084",
+     "Oddity Box Logo 123",
+     "Oddity Box Logo 143",
+     "Oddity Box Logo 099",
+     "Oddity Box Logo 007",
+     "Oddity Box Logo 116",
+     "Oddity Box Logo 030",
+     "Oddity Box Logo 129",
+     "Oddity Box Logo 038",
+     "Oddity Box Logo Final"
+    ],
+    "each_s": 0.06666666666666667
+   }
+  },
+  {
+   "kind": "logo",
+   "start": 8,
+   "beats": 2
+  },
+  {
+   "kind": "slam",
+   "start": 10,
+   "beats": 2,
+   "words": [
+    "ONE",
+    "BOX."
+   ],
+   "color": "cyan"
+  },
+  {
+   "kind": "slam",
+   "start": 12,
+   "beats": 2,
+   "words": [
+    "ENDLESS",
+    "ODDITIES!"
+   ],
+   "color": "pink"
+  },
+  {
+   "kind": "card",
+   "start": 14,
+   "beats": 1,
+   "text": "SHOOT IT!",
+   "color": "pink"
+  },
+  {
+   "kind": "game",
+   "start": 15,
+   "beats": 5,
+   "clip": "game01_0010_5b",
+   "game": "game01",
+   "title": "Lorem Blaster",
+   "tagline": "PLACEHOLDER POWER",
+   "color": "pink",
+   "new": false
+  },
+  {
+   "kind": "card",
+   "start": 20,
+   "beats": 1,
+   "text": "RACE IT!",
+   "color": "cyan"
+  },
+  {
+   "kind": "game",
+   "start": 21,
+   "beats": 5,
+   "clip": "game04_0040_5b",
+   "game": "game04",
+   "title": "Sit Amet Smash",
+   "tagline": "SAMPLE ACTION, REAL FUN",
+   "color": "cyan",
+   "new": false
+  },
+  {
+   "kind": "card",
+   "start": 26,
+   "beats": 1,
+   "text": "BUILD IT!",
+   "color": "lime"
+  },
+  {
+   "kind": "game",
+   "start": 27,
+   "beats": 5,
+   "clip": "game07_0020_5b",
+   "game": "game07",
+   "title": "Sed Do Slide",
+   "tagline": "NOT A REAL GAME",
+   "color": "lime",
+   "new": false
+  },
+  {
+   "kind": "card",
+   "start": 32,
+   "beats": 1,
+   "text": "SOLVE IT!",
+   "color": "purple"
+  },
+  {
+   "kind": "game",
+   "start": 33,
+   "beats": 5,
+   "clip": "game10_0050_5b",
+   "game": "game10",
+   "title": "Labore Lasers",
+   "tagline": "PIXELS PENDING",
+   "color": "purple",
+   "new": false
+  },
+  {
+   "kind": "slam",
+   "start": 38,
+   "beats": 2,
+   "words": [
+    "MORE",
+    "ON THE WAY!"
+   ],
+   "color": "yellow"
+  },
+  {
+   "kind": "rapid",
+   "start": 40,
+   "beats": 1,
+   "clip": "game01_0020_1b",
+   "game": "game01",
+   "title": "Lorem Blaster",
+   "index": 0
+  },
+  {
+   "kind": "rapid",
+   "start": 41,
+   "beats": 1,
+   "clip": "game06_0030_1b",
+   "game": "game06",
+   "title": "Elit Escape",
+   "index": 1
+  },
+  {
+   "kind": "rapid",
+   "start": 42,
+   "beats": 1,
+   "clip": "game11_0040_1b",
+   "game": "game11",
+   "title": "Magna Match",
+   "index": 2
+  },
+  {
+   "kind": "rapid",
+   "start": 43,
+   "beats": 1,
+   "clip": "game16_0050_1b",
+   "game": "game16",
+   "title": "Quis Quest",
+   "index": 3
+  },
+  {
+   "kind": "rapid",
+   "start": 44,
+   "beats": 1,
+   "clip": "game03_0060_1b",
+   "game": "game03",
+   "title": "Dolor Dash",
+   "index": 4
+  },
+  {
+   "kind": "rapid",
+   "start": 45,
+   "beats": 1,
+   "clip": "game08_0070_1b",
+   "game": "game08",
+   "title": "Eiusmod Echo",
+   "index": 5
+  },
+  {
+   "kind": "end",
+   "start": 46,
+   "beats": 10,
+   "text": "ON STEAM"
+  }
+ ]
+}
