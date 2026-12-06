@@ -18,6 +18,10 @@ lift and the ending land on a chord change. The games, chapters, taglines and in
 ../../shared/content.py, like every cut. Change LAYOUT to change the pacing;
 the music follows the edit.
 
+Opening and ending rules (shared/formats.py): the open event carries a `flash`
+of many logo variants that settles on the official logo; the end event shows
+the official logo and the QR together for at least 4 s.
+
 Usage:  python3 build_edl.py [--no-cut]
 """
 import json
@@ -34,9 +38,11 @@ sys.path.insert(0, str(ROOT / "shared"))
 sys.path.insert(0, str(ROOT / "music"))
 from content import (CLIPS_SRC, CROPS, NEW_GAMES, NO_CROP, RAPID,  # noqa: E402
                      SECTIONS, SHARD_SHOTS, TITLES)
+from formats import END, FLASH, flash_logos  # noqa: E402
 from covers import FRAMES, INTRO, STRETCH  # noqa: E402
 
 FPS = 30
+TAIL_FRAMES_S = 1.5  # the render holds the last frame this long
 BEAT_FRAMES = FRAMES[STYLE]
 BPM = 60.0 * FPS / BEAT_FRAMES
 BEAT_S = BEAT_FRAMES / FPS
@@ -44,7 +50,7 @@ BEAT_S = BEAT_FRAMES / FPS
 # two bars of the theme (twice that when the song plays the tune at half time).
 GRID = 8 * STRETCH.get(STYLE, 1)
 
-# Beats per event. Tuned so the cut runs about two and a half minutes.
+# Beats per event. Tuned so the LONG cut runs 150-180 s (shared/formats.py).
 LAYOUT = @LAYOUT@
 
 events = []
@@ -82,7 +88,11 @@ game_beats = [L["game"] + x for x in spread(-before_lift % GRID, len(games))]
 after_lift = len(RAPID) * L["rapid"] + L["launcher"] + L["grid"]
 launcher_pad, grid_pad = spread(-after_lift % GRID, 2)
 # --- Cold open over the box motif, then the theme starts on the logo -------------
-add("open", INTRO[STYLE], text="WHAT'S IN THE BOX?")
+# Opens with a quick flash through many logo variants, settling on the official
+# logo (shared/formats.py); only then does the cut go to the games.
+FLASH_EACH_S = 2 / FPS
+add("open", INTRO[STYLE], text="WHAT'S IN THE BOX?",
+    flash={"logos": flash_logos(), "each_s": FLASH_EACH_S})
 theme_start = beat
 add("logo", L["logo"])
 add("slam", L["slam"], words=["ONE", "BOX."], color="cyan")
@@ -107,10 +117,15 @@ cuts[f"launcher_carousel_x2_{lb}b"] = ("launcher", 9.5, lb * BEAT_S, 2, False)
 add("launcher", lb, clip=f"launcher_carousel_x2_{lb}b", text="ONE BOX. ALL THE ODDITIES.")
 add("grid", L["grid"] + grid_pad, text="THE BOX KEEPS GROWING")
 assert (beat - theme_start) % GRID == 0
-add("end", L["end"], text="ON STEAM")
+# Ends with the official logo and the QR together for at least END["min_s"].
+QR_IN_S = 0.5
+add("end", L["end"], text="ON STEAM", logo_qr_from_s=QR_IN_S)
+assert L["end"] * BEAT_S + TAIL_FRAMES_S - QR_IN_S >= END["min_s"], "end card too short for the logo + QR"
 
 edl = {"bpm": BPM, "fps": FPS, "beat_frames": BEAT_FRAMES, "total_beats": beat, "events": events}
 (HERE / "edl.json").write_text(json.dumps(edl, indent=1))
+LONG_S = beat * BEAT_S + TAIL_FRAMES_S
+assert 150 <= LONG_S <= 180, f"long cut is {LONG_S:.1f}s; shared/formats.py needs 150-180s: change LAYOUT"
 print(f"{len(events)} events, {beat} beats = {beat * BEAT_S:.1f}s, {len(cuts)} cuts")
 
 

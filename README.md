@@ -17,6 +17,26 @@ Six more cuts are set up and waiting for their look, one per cover in `music/`: 
 edit on its song's beat grid and its soundtrack already, plus a plain starter `trailer.gd` that renders
 every event with placeholder graphics (see [Starting a cut](#starting-a-cut)).
 
+## Every cut ships two versions
+
+Each cut is delivered twice, from the same assets, style, taglines and song (rules in
+[`shared/formats.py`](shared/formats.py), checked by `python3 shared/check_formats.py`):
+
+| Version | Format | Length | File in `renders/` |
+|---|---|---|---|
+| **Long** | 16:9, 1920x1080 | 2:30 to 3:00 | `Oddity_Box_Trailer_<Name>.mp4` |
+| **Short** | 9:16, 1080x1920, for Shorts/Reels/TikTok | 30 to 45 s | `Oddity_Box_Trailer_<Name>_Short.mp4` |
+
+The short keeps the cut's look and music but is re-cut for a phone. **The Cambell's Oddity Box logo and the
+Steam QR code must be on screen on every frame of the short**, on the topmost layer above any finish
+shader, at a fixed spot clear of the platform UI, with the QR on a white plate big enough to scan. The long
+version always **opens** with a quick flash through many of the logo variants in `shared/assets/logos/`,
+settling on the official one before it cuts to the game clips and animations, and always **ends** with at
+least 4 seconds of the official logo and the QR code together, plus the store line, a strip of covers and
+"more on the way". A new
+cut isn't done until both versions exist and `check_formats.py` passes; `build_edl.py` also refuses a
+long edit outside 150-180 s.
+
 ## Layout
 
 ```

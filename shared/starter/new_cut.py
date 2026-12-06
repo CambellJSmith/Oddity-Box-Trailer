@@ -7,7 +7,9 @@ makes cuts/<style>/ from the files beside this script: build_edl.py on the
 song's beat grid, make_music.py that plays the song on the edit,
 render.sh / preview.sh, the Godot project and a STARTER trailer.gd (plain
 placeholders for every event, to be replaced with the cut's own look). It then
-builds edl.json and audio/beat.wav. An existing cut folder is never touched.
+builds edl.json and audio/beat.wav. Every cut must ALSO get its vertical
+short (30-45 s, 1080x1920, logo + QR always on screen): see shared/formats.py,
+which `python3 shared/check_formats.py` enforces. An existing cut folder is never touched.
 """
 import os
 import shutil
@@ -22,7 +24,7 @@ from covers import FRAMES  # noqa: E402
 
 NAMES = {"orchestral": "Orchestral", "lofi": "LoFi", "rock": "Rock", "bossa": "Bossa",
          "reggae": "Reggae", "dnb": "DnB"}
-# Beats per event, picked per tempo so each cut runs about two and a half minutes.
+# Beats per event, picked per tempo so each long cut runs 150-180 s.
 LAYOUTS = {
     "orchestral": dict(logo=4, slam=2, card=2, game=6, rapid=1, launcher=8, grid=8, end=10),
     "lofi": dict(logo=4, slam=2, card=2, game=5, rapid=1, launcher=6, grid=6, end=8),

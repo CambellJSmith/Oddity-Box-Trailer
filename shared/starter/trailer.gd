@@ -170,18 +170,33 @@ static func slam(lf: int, dur := 6, from := 2.0) -> float:
 
 # ------------------------------------------------------------------ events
 func _ev_open(e: Dictionary) -> Dictionary:
+	# A quick flash through many logo variants, then it settles on the official
+	# logo and the question (shared/formats.py: the long cut always opens this way).
 	var root := Node2D.new()
 	root.add_child(_rect(PAL.ink))
-	var box := _sprite(box_logo, Vector2(W / 2, H / 2 - 60), 520)
-	var base := box.scale
-	root.add_child(box)
+	var names: Array = e.flash.logos
+	var per := maxi(1, int(round(float(e.flash.each_s) * 30.0)))
+	var flash_frames: int = per * (names.size() - 1)
+	var sprites: Array = []
+	for n in names:
+		var sp := _sprite(_img("res://assets/logos/%s.webp" % n), Vector2(W / 2, H / 2 - 60), 1300)
+		sp.visible = false
+		root.add_child(sp)
+		sprites.append(sp)
+	var final_sp: Sprite2D = sprites[sprites.size() - 1]
+	var base: Vector2 = final_sp.scale
 	var q := _text(e.text, 96, PAL.white, "italic")
 	q.position = Vector2(W / 2, H - 170)
 	root.add_child(q)
 	var upd := func(lf: int) -> void:
-		var pulse := maxf(0.0, 1.0 - float(lf % bf) / 6.0)
-		box.scale = base * (1.0 + 0.05 * pulse)
-		q.modulate.a = clampf(lf / 10.0, 0.0, 1.0)
+		var idx := mini(lf / per, names.size() - 1)
+		for i in sprites.size():
+			sprites[i].visible = i == idx
+		var settled := maxi(0, lf - flash_frames)
+		var pulse := maxf(0.0, 1.0 - float(settled % bf) / 6.0)
+		final_sp.scale = base * (1.0 + 0.05 * pulse)
+		q.visible = lf >= flash_frames
+		q.modulate.a = clampf(settled / 10.0, 0.0, 1.0)
 	return {"node": root, "update": upd}
 
 
@@ -303,19 +318,36 @@ func _ev_grid(e: Dictionary) -> Dictionary:
 
 
 func _ev_end(e: Dictionary) -> Dictionary:
+	# The long cut always finishes on the official logo AND the QR together for
+	# at least 4 s (shared/formats.py), with the store line, a strip of covers
+	# and "more on the way". Nothing may cover the logo or QR here.
 	var root := Node2D.new()
 	root.add_child(_rect(PAL.ink))
-	var logo := _sprite(logo_final, Vector2(W / 2, 400), 1200)
+	var logo := _sprite(logo_final, Vector2(W / 2 - 260, 330), 1000)
 	var base := logo.scale
 	root.add_child(logo)
 	var pill := _text(e.text, 120, PAL.yellow, "black")
-	pill.position = Vector2(W / 2, 800)
+	pill.position = Vector2(W / 2 - 260, 600)
 	root.add_child(pill)
-	var code := _sprite(qr, Vector2(W - 190, H - 190), 260)
+	var more := _text("MORE ODDITIES ON THE WAY!", 56, PAL.white, "italic")
+	more.position = Vector2(W / 2 - 260, 730)
+	root.add_child(more)
+	var code := _sprite(qr, Vector2(W - 330, 400), 380)
 	root.add_child(code)
+	var strip := Node2D.new()
+	root.add_child(strip)
+	var keys: Array = covers.keys()
+	keys.sort()
+	var n := mini(keys.size(), 10)
+	for i in n:
+		var c := _sprite(covers[keys[i * keys.size() / n]], Vector2(110 + i * 190, H - 130), 170)
+		strip.add_child(c)
+	var qr_in := int(float(e.logo_qr_from_s) * 30.0)
 	var upd := func(lf: int) -> void:
 		logo.scale = base * slam(lf, 10, 1.4)
 		pill.scale = Vector2.ONE * slam(lf - bf, 6, 2.0)
 		pill.visible = lf >= bf
-		code.modulate.a = clampf((lf - 2 * bf) / 10.0, 0.0, 1.0)
+		more.visible = lf >= 2 * bf
+		code.visible = lf >= qr_in
+		strip.position.y = lerpf(220.0, 0.0, clampf((lf - bf) / 12.0, 0.0, 1.0))
 	return {"node": root, "update": upd}
