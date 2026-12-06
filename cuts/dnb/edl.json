@@ -1,0 +1,573 @@
+{
+ "bpm": 180.0,
+ "fps": 30,
+ "beat_frames": 10,
+ "total_beats": 440,
+ "events": [
+  {
+   "kind": "open",
+   "start": 0,
+   "beats": 16,
+   "text": "WHAT'S IN THE BOX?"
+  },
+  {
+   "kind": "logo",
+   "start": 16,
+   "beats": 8
+  },
+  {
+   "kind": "slam",
+   "start": 24,
+   "beats": 4,
+   "words": [
+    "ONE",
+    "BOX."
+   ],
+   "color": "cyan"
+  },
+  {
+   "kind": "slam",
+   "start": 28,
+   "beats": 4,
+   "words": [
+    "ENDLESS",
+    "ODDITIES!"
+   ],
+   "color": "pink"
+  },
+  {
+   "kind": "card",
+   "start": 32,
+   "beats": 4,
+   "text": "SHOOT IT!",
+   "color": "pink",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 36,
+   "beats": 10,
+   "clip": "adorably_undead_0123_10b",
+   "game": "adorably_undead",
+   "title": "Adorably Undead",
+   "tagline": "CUTE MEETS CARNAGE",
+   "color": "pink",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 46,
+   "beats": 11,
+   "clip": "thumperman_0170_11b",
+   "game": "thumperman",
+   "title": "Thumperman",
+   "tagline": "BLAST THE BOTS. SAVE THE CITY.",
+   "color": "pink",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 57,
+   "beats": 10,
+   "clip": "robo_revenge_0175_10b",
+   "game": "robo_revenge",
+   "title": "Robo Revenge",
+   "tagline": "THE SCRAP FIGHTS BACK",
+   "color": "pink",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 67,
+   "beats": 11,
+   "clip": "shell_storm_0120_11b",
+   "game": "shell_storm",
+   "title": "Shell Storm",
+   "tagline": "RICOCHET RAMPAGE",
+   "color": "pink",
+   "new": false
+  },
+  {
+   "kind": "card",
+   "start": 78,
+   "beats": 4,
+   "text": "PUNCH IT!",
+   "color": "yellow",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 82,
+   "beats": 10,
+   "clip": "boxer_0030_10b",
+   "game": "boxer",
+   "title": "Boxer",
+   "tagline": "KNOCK ITS BLOCK OFF",
+   "color": "yellow",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 92,
+   "beats": 11,
+   "clip": "fatal_fight_0260_11b",
+   "game": "fatal_fight",
+   "title": "Fatal Fight",
+   "tagline": "FISTS VS. NIGHTMARES",
+   "color": "yellow",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 103,
+   "beats": 10,
+   "clip": "whizzing_lizards_0155_10b",
+   "game": "whizzing_lizards",
+   "title": "Whizzing Lizards",
+   "tagline": "LAST LIZARD STANDING",
+   "color": "yellow",
+   "new": false
+  },
+  {
+   "kind": "card",
+   "start": 113,
+   "beats": 4,
+   "text": "RACE IT!",
+   "color": "cyan",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 117,
+   "beats": 11,
+   "clip": "blockshift_blitz_0020_11b",
+   "game": "blockshift_blitz",
+   "title": "BlockShift Blitz",
+   "tagline": "BUILD IT. PAINT IT. RACE IT.",
+   "color": "cyan",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 128,
+   "beats": 10,
+   "clip": "crystal_run_0075_10b",
+   "game": "crystal_run",
+   "title": "Crystal Run",
+   "tagline": "MINE IT. HAUL IT. BANK IT.",
+   "color": "cyan",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 138,
+   "beats": 11,
+   "clip": "grind_theory_0080_11b",
+   "game": "grind_theory",
+   "title": "Grind Theory",
+   "tagline": "MASTER THE GRIND",
+   "color": "cyan",
+   "new": false
+  },
+  {
+   "kind": "card",
+   "start": 149,
+   "beats": 4,
+   "text": "BUILD IT!",
+   "color": "lime",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 153,
+   "beats": 10,
+   "clip": "bohr_builder_0040_10b",
+   "game": "bohr_builder",
+   "title": "Bohr Builder",
+   "tagline": "BUILD REAL ATOMS",
+   "color": "lime",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 163,
+   "beats": 11,
+   "clip": "fungophage_0040_11b",
+   "game": "fungophage",
+   "title": "Fungophage",
+   "tagline": "FIGHT THE FUNGUS WITHIN",
+   "color": "lime",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 174,
+   "beats": 10,
+   "clip": "cutpoint_0140_x2_10b",
+   "game": "cutpoint",
+   "title": "Cutpoint",
+   "tagline": "CUT THEIR LINES",
+   "color": "lime",
+   "new": false
+  },
+  {
+   "kind": "card",
+   "start": 184,
+   "beats": 4,
+   "text": "SOLVE IT!",
+   "color": "purple",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 188,
+   "beats": 11,
+   "clip": "gem_snap_0020_11b",
+   "game": "gem_snap",
+   "title": "Gem Snap",
+   "tagline": "MATCH. CHAIN. SNAP.",
+   "color": "purple",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 199,
+   "beats": 10,
+   "clip": "flickshift_0020_10b",
+   "game": "flickshift",
+   "title": "FlickShift",
+   "tagline": "SLIDE TO SOLVE",
+   "color": "purple",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 209,
+   "beats": 11,
+   "clip": "goalf_0040_11b",
+   "game": "goalf",
+   "title": "Goalf",
+   "tagline": "ENDLESS RETRO MINI-GOLF",
+   "color": "purple",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 220,
+   "beats": 10,
+   "clip": "kwizz_0040_10b",
+   "game": "kwizz",
+   "title": "Kwizz",
+   "tagline": "NAME AS MANY AS YOU CAN",
+   "color": "purple",
+   "new": false
+  },
+  {
+   "kind": "card",
+   "start": 230,
+   "beats": 4,
+   "text": "PARTY IT!",
+   "color": "orange",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 234,
+   "beats": 11,
+   "clip": "laser_sneks_0040_11b",
+   "game": "laser_sneks",
+   "title": "Laser Sneks",
+   "tagline": "EAT. GROW. TRAP EVERYONE.",
+   "color": "orange",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 245,
+   "beats": 10,
+   "clip": "punt_a_puck_0040_10b",
+   "game": "punt_a_puck",
+   "title": "Punt A Puck",
+   "tagline": "AIR HOCKEY, TURBOCHARGED",
+   "color": "orange",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 255,
+   "beats": 11,
+   "clip": "sticker_shock_0050_11b",
+   "game": "sticker_shock",
+   "title": "Sticker Shock",
+   "tagline": "RIP. COLLECT. TRADE.",
+   "color": "orange",
+   "new": false
+  },
+  {
+   "kind": "card",
+   "start": 266,
+   "beats": 4,
+   "text": "EXPLORE IT!",
+   "color": "cyan",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 270,
+   "beats": 10,
+   "clip": "wyrdlands_0220_10b",
+   "game": "wyrdlands",
+   "title": "Wyrdlands",
+   "tagline": "A WORLD THAT KEEPS UNFOLDING",
+   "color": "cyan",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 280,
+   "beats": 11,
+   "clip": "below_the_bones_0020_11b",
+   "game": "below_the_bones",
+   "title": "Below The Bones",
+   "tagline": "DESCEND. LOOT. SURVIVE.",
+   "color": "cyan",
+   "new": false
+  },
+  {
+   "kind": "game",
+   "start": 291,
+   "beats": 10,
+   "clip": "city_of_heroes_0020_10b",
+   "game": "city_of_heroes",
+   "title": "City Of Heroes",
+   "tagline": "FIVE HEROES. ONE CITY.",
+   "color": "cyan",
+   "new": false
+  },
+  {
+   "kind": "card",
+   "start": 301,
+   "beats": 4,
+   "text": "FRESH IN THE BOX!",
+   "color": "lime",
+   "new": true
+  },
+  {
+   "kind": "game",
+   "start": 305,
+   "beats": 11,
+   "clip": "skyline_stack_0200_11b",
+   "game": "skyline_stack",
+   "title": "Skyline Stack",
+   "tagline": "STACK THE SKYLINE",
+   "color": "lime",
+   "new": true
+  },
+  {
+   "kind": "game",
+   "start": 316,
+   "beats": 10,
+   "clip": "cubaria_0260_10b",
+   "game": "cubaria",
+   "title": "Cubaria",
+   "tagline": "MINE. CRAFT. SETTLE IN.",
+   "color": "lime",
+   "new": true
+  },
+  {
+   "kind": "game",
+   "start": 326,
+   "beats": 11,
+   "clip": "cog_dash_0045_11b",
+   "game": "cog_dash",
+   "title": "Cog Dash",
+   "tagline": "RUN. JUMP. STOMP. BLAST.",
+   "color": "lime",
+   "new": true
+  },
+  {
+   "kind": "game",
+   "start": 337,
+   "beats": 11,
+   "clip": "shard_city_0262_11b",
+   "game": "shard_city",
+   "title": "Shard City",
+   "tagline": "LOSE YOURSELF IN THE FOG",
+   "color": "lime",
+   "new": true
+  },
+  {
+   "kind": "slam",
+   "start": 348,
+   "beats": 4,
+   "words": [
+    "MORE",
+    "ON THE WAY!"
+   ],
+   "color": "yellow"
+  },
+  {
+   "kind": "rapid",
+   "start": 352,
+   "beats": 2,
+   "clip": "boxer_0095_2b",
+   "game": "boxer",
+   "title": "Boxer",
+   "index": 0
+  },
+  {
+   "kind": "rapid",
+   "start": 354,
+   "beats": 2,
+   "clip": "skyline_stack_0240_2b",
+   "game": "skyline_stack",
+   "title": "Skyline Stack",
+   "index": 1
+  },
+  {
+   "kind": "rapid",
+   "start": 356,
+   "beats": 2,
+   "clip": "bohr_builder_0320_2b",
+   "game": "bohr_builder",
+   "title": "Bohr Builder",
+   "index": 2
+  },
+  {
+   "kind": "rapid",
+   "start": 358,
+   "beats": 2,
+   "clip": "sticker_shock_0150_2b",
+   "game": "sticker_shock",
+   "title": "Sticker Shock",
+   "index": 3
+  },
+  {
+   "kind": "rapid",
+   "start": 360,
+   "beats": 2,
+   "clip": "cog_dash_0165_2b",
+   "game": "cog_dash",
+   "title": "Cog Dash",
+   "index": 4
+  },
+  {
+   "kind": "rapid",
+   "start": 362,
+   "beats": 2,
+   "clip": "thumperman_0085_2b",
+   "game": "thumperman",
+   "title": "Thumperman",
+   "index": 5
+  },
+  {
+   "kind": "rapid",
+   "start": 364,
+   "beats": 2,
+   "clip": "blockshift_blitz_0036_2b",
+   "game": "blockshift_blitz",
+   "title": "BlockShift Blitz",
+   "index": 6
+  },
+  {
+   "kind": "rapid",
+   "start": 366,
+   "beats": 2,
+   "clip": "cubaria_0220_2b",
+   "game": "cubaria",
+   "title": "Cubaria",
+   "index": 7
+  },
+  {
+   "kind": "rapid",
+   "start": 368,
+   "beats": 2,
+   "clip": "laser_sneks_0120_2b",
+   "game": "laser_sneks",
+   "title": "Laser Sneks",
+   "index": 8
+  },
+  {
+   "kind": "rapid",
+   "start": 370,
+   "beats": 2,
+   "clip": "crystal_run_0140_2b",
+   "game": "crystal_run",
+   "title": "Crystal Run",
+   "index": 9
+  },
+  {
+   "kind": "rapid",
+   "start": 372,
+   "beats": 2,
+   "clip": "shard_city_05_endless_library_2b",
+   "game": "shard_city",
+   "title": "Shard City",
+   "index": 10
+  },
+  {
+   "kind": "rapid",
+   "start": 374,
+   "beats": 2,
+   "clip": "whizzing_lizards_0070_2b",
+   "game": "whizzing_lizards",
+   "title": "Whizzing Lizards",
+   "index": 11
+  },
+  {
+   "kind": "rapid",
+   "start": 376,
+   "beats": 2,
+   "clip": "fatal_fight_0300_2b",
+   "game": "fatal_fight",
+   "title": "Fatal Fight",
+   "index": 12
+  },
+  {
+   "kind": "rapid",
+   "start": 378,
+   "beats": 2,
+   "clip": "grind_theory_0280_2b",
+   "game": "grind_theory",
+   "title": "Grind Theory",
+   "index": 13
+  },
+  {
+   "kind": "rapid",
+   "start": 380,
+   "beats": 2,
+   "clip": "wyrdlands_0340_2b",
+   "game": "wyrdlands",
+   "title": "Wyrdlands",
+   "index": 14
+  },
+  {
+   "kind": "rapid",
+   "start": 382,
+   "beats": 2,
+   "clip": "adorably_undead_0010_2b",
+   "game": "adorably_undead",
+   "title": "Adorably Undead",
+   "index": 15
+  },
+  {
+   "kind": "launcher",
+   "start": 384,
+   "beats": 16,
+   "clip": "launcher_carousel_x2_16b",
+   "text": "ONE BOX. ALL THE ODDITIES."
+  },
+  {
+   "kind": "grid",
+   "start": 400,
+   "beats": 16,
+   "text": "THE BOX KEEPS GROWING"
+  },
+  {
+   "kind": "end",
+   "start": 416,
+   "beats": 24,
+   "text": "ON STEAM"
+  }
+ ]
+}

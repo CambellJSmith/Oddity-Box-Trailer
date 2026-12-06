@@ -20,3 +20,4 @@ cuts/retro/import.log
 # Godot editor cache, Python bytecode
 .godot/
 __pycache__/
+music/songs/

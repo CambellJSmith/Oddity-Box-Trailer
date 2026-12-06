@@ -4,13 +4,18 @@ The trailer for **Cambell's Oddity Box**, a growing collection of mini-games on 
 ([store page](https://store.steampowered.com/app/4281680/)).
 It's about 2:30 of retro poppy motion graphics intercut with gameplay from every game in the box.
 
-There are three trailers, all equally the trailer: the same games, clips and taglines told in three styles.
+There are three finished trailers, all equally the trailer: the same games, clips and taglines told in three styles.
 
 - **Retro** (`cuts/retro/`): poppy retro paper, stickers and starbursts with a chiptune score.
 - **Neon** (`cuts/neon/`): 80s arcade / VHS synthwave, with chrome and neon type, a sunset grid, slanted
   panels, split-screen mosaics and a fast-forward montage, over a synthwave score.
 - **Comic** (`cuts/comic/`): a Saturday-morning comic book. Each genre is a page whose panels come alive
   one by one, with caption boxes, SFX bursts and speech bubbles, over a funky breakbeat score.
+
+Six more cuts are set up and waiting for their look, one per cover in `music/`: **Orchestral**,
+**LoFi**, **Rock**, **Bossa**, **Reggae** and **DnB** (`cuts/orchestral/` ... `cuts/dnb/`). Each has its
+edit on its song's beat grid and its soundtrack already, plus a plain starter `trailer.gd` that renders
+every event with placeholder graphics (see [Starting a cut](#starting-a-cut)).
 
 ## Layout
 
@@ -20,10 +25,17 @@ cuts/
   retro/          one Godot 4 project per cut: its edit, graphics, music and render scripts
   neon/
   comic/
+  orchestral/     set up with their music; the graphics are still the starter placeholders
+  lofi/  rock/  bossa/  reggae/  dnb/
+music/
+  covers.py       six more covers of the theme (orchestral, lofi, rock, bossa, reggae, dnb)
+  synth.py        the instruments, drums and mixer they're made with
+  songs/          (not committed) standalone renders of each cover, from `python3 covers.py`
 shared/
   assets/         covers, logos, fonts, paper textures and the Steam QR, used by every cut
   content.py      what the trailer shows: games, titles, taglines, chapters, in-points, crops, montage
   encode_100mb.sh encodes a cut's render to a 1080p MP4 just under 100 MB
+  starter/        the template a new cut is made from, and new_cut.py which makes one
 renders/          the finished trailers
 docs/             screenshots
 repos/            (not committed) clones of the Oddity-* game repos, for capturing
@@ -64,6 +76,14 @@ cut's own style: Retro as chiptune, Neon as a synthwave anthem, Comic as swung f
 Covers can change the instruments, tempo, groove and feel, but not the tune. A new cut covers the theme
 too. `docs/theme_covers.mp3` plays the three covers' openings back to back.
 
+`music/covers.py` holds six more covers on a shared toolkit (`music/synth.py`), each the theme note for
+note in its own style: orchestral (horns and strings, 100 BPM), lo-fi (flute over swung drums and
+Rhodes, 81.8), rock (lead guitar over power chords, 150), bossa nova (flute over nylon guitar, 128.6),
+reggae (melodica over a one-drop, 75) and drum & bass (half-time supersaw over breaks and reese bass, 180).
+Every tempo is a whole number of frames per beat at 30 fps, so a cut can use it as its beat grid. Each
+render prints how far the melody sits above the rest of the mix, so no style buries the tune.
+`python3 music/covers.py [style ...]` writes them to `music/songs/`.
+
 ### Inside each cut
 Every cut has the same shape:
 - `build_edl.py` lays `shared/content.py` out on the cut's beat grid (Retro 120 BPM, Neon 112.5,
@@ -92,8 +112,22 @@ sit inside, and each speech balloon's tail points at the action in its game's cl
 `trailer.gd`). The music needs scipy. The lettering font is Fredoka (SIL Open Font License,
 `cuts/comic/fonts/Fredoka-OFL.txt`).
 
+### Starting a cut
+`python3 shared/starter/new_cut.py <style>` makes `cuts/<style>/` for one of the covers in
+`music/covers.py` and builds its `edl.json` and `audio/beat.wav`. (The six above were made this way.)
+- `build_edl.py` uses the song's tempo as the beat grid and the same form as the song: the box motif
+  under the cold open, the theme starting on the logo, the key lift on the montage's first cut and the
+  end motif over the end card. A few spotlights get a beat more so the montage and end card land on
+  the song's two-bar grid. `LAYOUT` at the top sets how many beats each kind of event gets.
+- `make_music.py` plays the cover on the edit through `covers.Form.from_edl`, so changing the edit
+  moves the music with it. To change the arrangement, change the style in `music/covers.py`.
+- `trailer.gd` is a STARTER: plain placeholders for every event (open, logo, slam, card, game, rapid,
+  launcher, grid, end), so the cut renders end to end in sync before it has a look. A clip that hasn't
+  been cut yet shows as a labelled dark frame. Replace its `_ev_*` functions with the cut's own style.
+- `render.sh` writes `renders/Oddity_Box_Trailer_<Style>.mp4` like the other cuts.
+
 To change in-points or add games, clone the `Oddity-*` repos into `repos/`, recapture, edit
 `shared/content.py`, and rerun each cut's `build_edl.py`.
 
 ## Requirements
-Godot 4.x, Python 3 with numpy (and scipy for the neon and comic cuts), ffmpeg (with libx264 and libtheora), Weston, and qrencode.
+Godot 4.x, Python 3 with numpy (and scipy for every cut except Retro, and for `music/`), ffmpeg (with libx264 and libtheora), Weston, and qrencode.
