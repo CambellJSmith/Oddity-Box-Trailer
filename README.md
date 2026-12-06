@@ -35,7 +35,6 @@ Each cut's `render.sh` builds the edit, synthesizes the music, renders the trail
 it to `renders/`: `Oddity_Box_Trailer_Retro.mp4`, `Oddity_Box_Trailer_Neon.mp4` or `Oddity_Box_Trailer_Comic.mp4`
 (1080p, just under 100 MB) straight away, with no separate master. `shared/encode_100mb.sh` sizes the
 bitrate to the trailer's length so every render fits GitHub's 100 MB per-file limit and can be committed.
-The older 480p `*_10mb.mp4` copies are still in `renders/` until each cut is re-rendered.
 
 `preview.sh <from_frame> <frames>` in each cut renders just a section to `out/preview.avi`; start it at
 an event's first frame. Each cut's `out/` folder is scratch space and isn't committed.
