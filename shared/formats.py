@@ -17,9 +17,9 @@ The LONG version's shape:
            official logo ("Oddity Box Logo Final.webp"). Only after that does it
            cut to the game clips and the fun animation stuff.
   ENDING   always finishes with at least END["min_s"] seconds on which the
-           official logo AND the Steam QR code are on screen together, plus other
-           good stuff: the store line ("ON STEAM"), the tagline, a strip of game
-           covers, "more on the way". Nothing covers the logo or QR in that time.
+           official logo AND the Steam QR code are on screen together, plus whatever
+           other good stuff suits the cut (the store line, a tagline, "more on the
+           way", ...: none of it is required). Nothing covers the logo or QR in that time.
 
 The SHORT must show the "Cambell's Oddity Box" logo AND the Steam QR code on
 screen on EVERY frame, from the first to the last (no fades-in, no cover-ups

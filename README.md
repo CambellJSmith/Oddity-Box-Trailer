@@ -32,8 +32,8 @@ Steam QR code must be on screen on every frame of the short**, on the topmost la
 shader, at a fixed spot clear of the platform UI, with the QR on a white plate big enough to scan. The long
 version always **opens** with a quick flash through many of the logo variants in `shared/assets/logos/`,
 settling on the official one before it cuts to the game clips and animations, and always **ends** with at
-least 4 seconds of the official logo and the QR code together, plus the store line, a strip of covers and
-"more on the way". A new
+least 4 seconds of the official logo and the QR code together, plus whatever other good stuff suits the cut
+(none of it required). A new
 cut isn't done until both versions exist and `check_formats.py` passes; `build_edl.py` also refuses a
 long edit outside 150-180 s.
 

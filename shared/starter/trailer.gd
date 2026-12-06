@@ -319,8 +319,8 @@ func _ev_grid(e: Dictionary) -> Dictionary:
 
 func _ev_end(e: Dictionary) -> Dictionary:
 	# The long cut always finishes on the official logo AND the QR together for
-	# at least 4 s (shared/formats.py), with the store line, a strip of covers
-	# and "more on the way". Nothing may cover the logo or QR here.
+	# at least 4 s (shared/formats.py), with the store line
+	# and "more on the way" as examples of extras. Nothing may cover the logo or QR here.
 	var root := Node2D.new()
 	root.add_child(_rect(PAL.ink))
 	var logo := _sprite(logo_final, Vector2(W / 2 - 260, 330), 1000)
@@ -334,14 +334,6 @@ func _ev_end(e: Dictionary) -> Dictionary:
 	root.add_child(more)
 	var code := _sprite(qr, Vector2(W - 330, 400), 380)
 	root.add_child(code)
-	var strip := Node2D.new()
-	root.add_child(strip)
-	var keys: Array = covers.keys()
-	keys.sort()
-	var n := mini(keys.size(), 10)
-	for i in n:
-		var c := _sprite(covers[keys[i * keys.size() / n]], Vector2(110 + i * 190, H - 130), 170)
-		strip.add_child(c)
 	var qr_in := int(float(e.logo_qr_from_s) * 30.0)
 	var upd := func(lf: int) -> void:
 		logo.scale = base * slam(lf, 10, 1.4)
@@ -349,5 +341,4 @@ func _ev_end(e: Dictionary) -> Dictionary:
 		pill.visible = lf >= bf
 		more.visible = lf >= 2 * bf
 		code.visible = lf >= qr_in
-		strip.position.y = lerpf(220.0, 0.0, clampf((lf - bf) / 12.0, 0.0, 1.0))
 	return {"node": root, "update": upd}
