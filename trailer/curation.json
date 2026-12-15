@@ -1,0 +1,18 @@
+{
+ "Prismfall": [["02_surge_unleashed.mp4"],["01_reactor_finale.mp4"],["03_powder_keg_multiball.mp4"],["05_tidal_laser_volley.mp4"],["04_warden_boss.mp4"],["06_static_bloom_fireball.mp4"]],
+ "AdorablyUndead": [["02_napalm_inferno.mp4"],["01_minigun_horde.mp4"],["03_shotgun_blasts.mp4"],["04_katana_slash.mp4"],["05_rocket_blasts.mp4"],["06_dynamite_toss.mp4"]],
+ "ShardCity": [["03_snowfield_bones.mp4"],["02_sea_vents.mp4"],["01_library_stair.mp4"],["04_giant_flesh_tree.mp4"],["05_drowned_ruins.mp4"]],
+ "StickerShock": [["01_premium_pack_rip.mp4"],["03_holo_inspect.mp4"],["02_sticker_slam_book.mp4"],["05_pack_rip_gold.mp4"],["04_peel_and_move.mp4"]],
+ "Swordstress": [["01_triple_counter_bullet_time.mp4"],["02_blade_storm.mp4"],["04_double_counter_combo.mp4"],["03_freeflow_combo_x54.mp4"],["05_blade_strike_slow_mo.mp4"]],
+ "Boxer": [["02_headoff_counter.mp4",{"best_in":0.8}],["01_headoff_ko.mp4",{"best_in":0.6}],["03_title_fight_ko.mp4",{"best_in":0.6}],["04_slips_and_counters.mp4"],["06_toe_to_toe.mp4"],["05_big_combos.mp4"]],
+ "KaijuInMyPocket": [["02_pyromoth_ember_storm.mp4"],["01_godzilla_atomic_breath.mp4"],["03_rubbleback_quake.mp4"],["04_inkraken_water_beam.mp4"],["05_bloomaw_vines.mp4"],["06_kaiju_duel.mp4"]],
+ "LalaInCloudLand": [["01_gum_powers_canyon.mp4",{"zoom":1.45}],["03_restless_knot_boss.mp4",{"zoom":1.45}],["06_hollow_lamp_boss.mp4",{"zoom":1.45}],["02_staff_combo_garden.mp4",{"zoom":1.45}],["05_gum_bubble_bay.mp4",{"zoom":1.45}],["04_uncounted_boss.mp4",{"zoom":1.45}]],
+ "Digestion": [["01_blood_tides_soulfire.mp4"],["02_furnace_spread_barrage.mp4"],["03_widow_gardens_missiles.mp4"],["04_furnace_jailer_boss.mp4"],["05_widow_queen_boss.mp4"]],
+ "SpudBall": [["01_halftime_crowd_sweep.mp4"],["03_berries_knockdowns.mp4",{"zoom":2.3,"fy":0.5}],["02_berries_tackles.mp4",{"zoom":2.3,"fy":0.5}],["04_carrots_chase.mp4",{"zoom":2.3,"fy":0.5}],["05_chillies_scrap.mp4",{"zoom":2.3,"fy":0.5}]],
+ "Irongrave": [["01_dredge_boss_kill.mp4"],["02_rocket_yard_crowd.mp4"],["04_scattergun_refinery.mp4"],["03_dredge_boss_fight.mp4"]],
+ "SkyLineStack": [["01_crane_rise_tower.mp4"],["03_combo_sparks_high_altitude.mp4",{"zoom":1.4,"fy":0.62}],["02_perfect_combo_closeup.mp4",{"zoom":1.3,"fy":0.62}],["04_dramatic_tip_and_fall.mp4",{"zoom":1.4,"fy":0.62}],["05_early_stack_combo.mp4",{"zoom":1.3,"fy":0.62}]],
+ "CogDash": [["03_solar_rainbow_run.mp4",{"zoom":1.2,"fx":0.4,"fy":0.62}],["02_overlord_boss.mp4",{"zoom":1.15,"fy":0.6}],["01_smelter_coin_run.mp4",{"zoom":1.2,"fx":0.4,"fy":0.62}],["04_vale_stomp_run.mp4",{"zoom":1.2,"fx":0.4,"fy":0.62}],["05_assembly_factory.mp4",{"zoom":1.2,"fx":0.4,"fy":0.62}],["06_deep_dive_swim.mp4",{"zoom":1.2,"fy":0.6}]],
+ "NuClear": [["01_busy_shelter.mp4",{"zoom":1.35,"fx":0.4,"fy":0.64}],["05_base_pan.mp4",{"zoom":1.35,"fx":0.4,"fy":0.64}],["02_building_rooms.mp4",{"zoom":1.3,"fx":0.35,"fy":0.5}],["03_raiders_at_gate.mp4",{"zoom":1.35,"fx":0.5,"fy":0.62}],["04_gate_breach.mp4",{"zoom":1.35,"fx":0.5,"fy":0.62}]],
+ "FatalFight": [["02_meridian_glacier_shrine.mp4",{"zoom":1.3,"fy":0.62}],["01_unibeam_neon_rooftop.mp4",{"zoom":1.3,"fy":0.62}],["05_glacier_combo_brawl.mp4",{"zoom":1.3,"fy":0.62}],["04_pillar_of_flame_forge.mp4",{"zoom":1.3,"fy":0.62}],["03_cathedral_star_duel.mp4",{"zoom":1.3,"fy":0.62}]],
+ "Launcher": [["01_carousel_flick.mp4"],["02_grid_scroll.mp4"],["03_cartridge_launch_hop.mp4"]]
+}

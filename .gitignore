@@ -1,0 +1,11 @@
+repos/
+capture/
+clips/
+final/
+review/
+trailer/frames/
+trailer/build/
+trailer/.godot/
+trailer/override.cfg
+trailer/nohup.out
+*.avi
