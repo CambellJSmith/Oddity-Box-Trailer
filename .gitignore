@@ -12,3 +12,4 @@ trailer/.godot/
 trailer/override.cfg
 trailer/nohup.out
 *.avi
+__pycache__/
