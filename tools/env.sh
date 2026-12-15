@@ -1,5 +1,7 @@
 # Source this before running Godot by hand. Keeps saves/settings away from the real user profile.
-export W="/home/cambelljsmith/.config/Claude/scratch-workspaces/76909898-087e-4706-84c3-f6fe103eed44/f96a9ee9-a1e0-458c-939a-26113a5a9fa0/scratch-2026-12-15-d21f5c"
-export HOME=/home/cambelljsmith/.config/Claude/scratch-workspaces/76909898-087e-4706-84c3-f6fe103eed44/f96a9ee9-a1e0-458c-939a-26113a5a9fa0/scratch-2026-12-15-d21f5c/capture/home XDG_DATA_HOME=/home/cambelljsmith/.config/Claude/scratch-workspaces/76909898-087e-4706-84c3-f6fe103eed44/f96a9ee9-a1e0-458c-939a-26113a5a9fa0/scratch-2026-12-15-d21f5c/capture/home/data XDG_CONFIG_HOME=/home/cambelljsmith/.config/Claude/scratch-workspaces/76909898-087e-4706-84c3-f6fe103eed44/f96a9ee9-a1e0-458c-939a-26113a5a9fa0/scratch-2026-12-15-d21f5c/capture/home/config
-export XDG_CACHE_HOME=/home/cambelljsmith/.config/Claude/scratch-workspaces/76909898-087e-4706-84c3-f6fe103eed44/f96a9ee9-a1e0-458c-939a-26113a5a9fa0/scratch-2026-12-15-d21f5c/capture/home/cache
+export W="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+mkdir -p "$W/capture/home/data" "$W/capture/home/config" "$W/capture/home/cache"
+export HOME="$W/capture/home" XDG_DATA_HOME="$W/capture/home/data" XDG_CONFIG_HOME="$W/capture/home/config" XDG_CACHE_HOME="$W/capture/home/cache"
 export WAYLAND_DISPLAY=wl-trailer
+# Needs a headless compositor on that socket, e.g.:
+#   weston --backend=headless --width=1920 --height=1080 --socket=wl-trailer &
