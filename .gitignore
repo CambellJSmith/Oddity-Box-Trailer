@@ -1,6 +1,9 @@
 repos/
 capture/
-clips/
+clips_orig/
+clips_small/
+final_5x/
+final_100/
 final/
 review/
 trailer/frames/
